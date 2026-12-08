@@ -12,6 +12,12 @@ classes: wide
 - **[USENIX NSDI'27]** Coordinated Networking for On-Device Agent-Augmented Real-Time Communication [[arXiv](https://arxiv.org/abs/2607.22854v1){:target="_blank" rel="noopener"}]  
   **Goodsol Lee**, Juheon Yi, Jinglu Wang, Haowen Xu, Saewoong Bahk, Yan Lu  
 
+- **[IEEE INFOCOM'27]** CONCORD: Coordinating Radio Scheduling and Congestion Signaling for L4S in 5G  
+  Juhun Shin, **Goodsol Lee**, Jeongyeup Paek, Youngwook Son, Yunseo Nam, Sangtae Ha, Kyunghan Lee  
+
+- **[IEEE INFOCOM'27]** SCALE: Scalable 5G RAN Slicing for User-Centric Services  
+  Juhun Shin, **Goodsol Lee**, Jeongyeup Paek, Sangtae Ha, Youngwook Son, Saewoong Bahk  
+
 - **[USENIX NSDI'26]** QCON: Seamless QoE-Aware 5G Streaming via Multi-Connectivity [[PDF](/files/NSDI26-QCON.pdf){:target="_blank" rel="noopener"}] [[Slides](/files/NSDI26-QCON-slides.pdf){:target="_blank" rel="noopener"}] [[Code](https://github.com/goodsollee/qcon-nsdi26){:target="_blank" rel="noopener"}] [[Video](https://www.youtube.com/watch?v=bzGXb57aiFA){:target="_blank" rel="noopener"}]  
   **Goodsol Lee**, Junhong Min, Seyeon Kim, Juheon Yi, Kwang Taik Kim, Mung Chiang, Sangtae Ha, Kyunghan Lee, Saewoong Bahk  
 
@@ -25,7 +31,7 @@ classes: wide
   Juheon Yi, **Goodsol Lee**, Minkyung Jeong, Seokgyeong Shin, Daehyeok Kim, Youngki Lee  
 
 - **[IEEE INFOCOM'25]** César: Cellular Resource Scheduling-Aware Congestion Control  
-  Juhun Shin, **Goodsol Lee**, Jeongyeop Paek, Saewoong Bahk  
+  Juhun Shin, **Goodsol Lee**, Jeongyeup Paek, Saewoong Bahk  
 
 
 
